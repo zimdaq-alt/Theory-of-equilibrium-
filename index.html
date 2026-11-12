@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Theory of Equilibrium — Euclid DR1 predictions: density-dependent gravity, void sizes, w₀ = −1.05</title>
+<meta name="description" content="Theory of Equilibrium v5.0 by Timothy M. Zimmer — pre-registered Euclid DR1 predictions for density-dependent gravity: +4.28% void size excess, +2% dwarf galaxy excess, w_eff = −1.05. Frozen 11 October 2026. DOI 10.5281/zenodo.23305333." />
+<meta name="keywords" content="Theory of Equilibrium, Euclid DR1 predictions, density-dependent gravity, void sizes, cosmic voids, dwarf galaxy excess, w0, w_eff -1.05, eta rho, modified gravity, Timothy Zimmer" />
+<meta name="author" content="Timothy M. Zimmer" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Theory of Equilibrium — Euclid DR1 predictions: density-dependent gravity, void sizes, w₀ = −1.05" />
+<meta property="og:description" content="Pre-registered predictions frozen 11 Oct 2026 before Euclid DR1: void sizes +4.28%, dwarf galaxies +2%, w_eff = −1.05. η(ρ) density-dependent gravity with η_void = 0.959." />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Theory of Equilibrium — Euclid DR1 predictions" />
+<meta name="twitter:description" content="Density-dependent gravity η(ρ). Frozen predictions for Euclid DR1: voids +4.28%, dwarfs +2%, w₀ = −1.05. DOI 10.5281/zenodo.23305333" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Theory of Equilibrium — Euclid DR1 predictions: density-dependent gravity, void sizes, w0 = -1.05",
+  "name": "Theory of Equilibrium v5.0 — Consolidated Pre-Registration Record",
+  "author": { "@type": "Person", "name": "Timothy M. Zimmer" },
+  "datePublished": "2026-10-11",
+  "about": ["Euclid DR1", "density-dependent gravity", "cosmic voids", "dwarf galaxies", "dark energy equation of state", "modified gravity"],
+  "identifier": [
+    { "@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.23305333" },
+    { "@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.23891826" }
+  ],
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.23305333",
+    "https://doi.org/10.5281/zenodo.23891826",
+    "https://doi.org/10.5281/zenodo.23305968"
+  ],
+  "abstract": "The Theory of Equilibrium proposes density-dependent gravity: gravity weakens slightly where matter is thin. In voids the effective gravitational strength falls to eta = 0.959 of its standard value. The model was frozen on 11 October 2026, one month before Euclid DR1, with three falsifiable predictions: a +4.28% void size excess, a +2% dwarf galaxy excess, and an effective dark-energy equation of state w_eff = -1.05 at z = 0."
+}
+</script>
+<style>
+  :root{
+    --bg:#f7f7f5; --surface:#ffffff; --surface2:#eef1f3;
+    --ink:#14181d; --muted:#5b6570; --line:#dde1e5;
+    --accent:#0f3a4d; --accent-ink:#ffffff; --accent-soft:#e6eef2;
+    --gold:#8a6d1b; --gold-bg:#fdf6dd;
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1216; --surface:#171d23; --surface2:#1e262f;
+      --ink:#eef1f4; --muted:#a8b2bc; --line:#2a343f;
+      --accent:#7fc4dd; --accent-ink:#0b1e28; --accent-soft:#162a35;
+      --gold:#e6c86a; --gold-bg:#2a2412;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family: ui-sans-system, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 56px}
+  /* header band */
+  .top{border-bottom:1px solid var(--line);background:var(--surface)}
+  .top-inner{max-width:880px;margin:0 auto;padding:28px 20px 22px}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .kicker span{color:var(--accent)}
+  h1{font-family: Georgia, "Times New Roman", serif;font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 12px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .subtitle{font-size:17px;line-height:1.55;color:var(--muted);max-width:680px;margin:0}
+  .byline{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+  .byline strong{color:var(--ink)}
+  .doi-bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--accent)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-secondary{background:transparent;color:var(--accent)}
+  .btn:active{transform:translateY(1px)}
+  /* sections */
+  section{margin-top:28px}
+  h2{font-family:Georgia,serif;font-size:22px;line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+  h3{font-size:15px;margin:0 0 6px}
+  p{margin:0 0 12px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .card + .card{margin-top:14px}
+  .abstract{font-size:16.5px;line-height:1.7}
+  .abstract strong{color:var(--accent)}
+  /* formula */
+  .formula{background:var(--accent);color:var(--accent-ink);border-radius:var(--radius);padding:20px 20px 16px;text-align:center}
+  @media (prefers-color-scheme: dark){ .formula{background:#12303f;color:#eaf6fb} .formula .f-note{color:#a8c9d8} }
+  .formula .f-main{font-family:Georgia,serif;font-size:clamp(20px,4vw,28px);letter-spacing:.01em}
+  .formula .f-note{font-size:13.5px;opacity:.85;margin-top:6px}
+  .params{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+  .param{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}
+  .param b{display:block;font-size:18px}
+  .param span{font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+  @media(max-width:640px){.params{grid-template-columns:1fr 1fr}}
+  /* predictions */
+  .preds{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  @media(max-width:720px){.preds{grid-template-columns:1fr}}
+  .pred{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .pred-num{font-family:Georgia,serif;font-size:34px;line-height:1;color:var(--accent)}
+  .pred h3{margin-top:8px;font-size:16px}
+  .pred p{font-size:14px;color:var(--muted);margin:0}
+  .pred .tag{display:inline-block;margin-top:10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;padding:4px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+  /* records */
+  .record{display:flex;gap:16px;align-items:flex-start}
+  @media(max-width:600px){.record{flex-direction:column}}
+  .record-main{flex:1;min-width:0}
+  .record-main p{font-size:14px;color:var(--muted)}
+  .doi{font-family: ui-monospace, SFMono-Regular, Menlo, monospace;font-size:13px;background:var(--surface2);padding:6px 9px;border-radius:6px;display:inline-block;word-break:break-all}
+  .copy-btn{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;cursor:pointer;font-size:13px;white-space:nowrap}
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0}
+  .timeline li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .timeline li:last-child{border-bottom:none}
+  .t-date{flex:0 0 118px;font-weight:700;font-size:13px;color:var(--accent);padding-top:2px}
+  @media(max-width:560px){.timeline li{flex-direction:column;gap:2px}.t-date{flex:none}}
+  .t-body{font-size:14.5px}
+  .t-body span{color:var(--muted)}
+  /* honest note */
+  .note{background:var(--gold-bg);border:1px solid color-mix(in srgb, var(--gold) 35%, transparent);border-radius:var(--radius);padding:16px 18px;font-size:14.5px}
+  .note strong{color:var(--gold)}
+  /* footer / find */
+  .find{font-size:13.5px;color:var(--muted);line-height:1.7}
+  .find a{word-break:break-all}
+  footer{margin-top:36px;border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="kicker">Pre-registration &bull; <span>Euclid DR1</span> &bull; Cosmology</div>
+    <h1>Theory of Equilibrium — <em>Euclid DR1 predictions:</em> density-dependent gravity, void sizes, w<sub>0</sub> = −1.05</h1>
+    <p class="subtitle">Gravity gets a little weaker where matter gets thin. One equation, frozen before the data — with three numbers Euclid can check.</p>
+    <div class="byline">
+      <span><strong>Timothy M. Zimmer</strong> — Independent researcher</span>
+      <span>Frozen: <strong>11 October 2026</strong></span>
+      <span>Version: <strong>v5.0</strong></span>
+    </div>
+    <div class="doi-bar">
+      <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.23305333" target="_blank" rel="noopener">Read the frozen record on Zenodo ↗</a>
+      <a class="btn btn-secondary" href="https://doi.org/10.5281/zenodo.23891826" target="_blank" rel="noopener">w<sub>eff</sub> definition note ↗</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section aria-labelledby="abstract-h">
+    <h2 id="abstract-h">Abstract</h2>
+    <div class="card">
+      <p class="abstract">The <strong>Theory of Equilibrium</strong> proposes <strong>density-dependent gravity</strong>: the effective strength of gravity depends on the local matter density, weakening in low-density environments. In cosmic voids the model gives <strong>η = 0.959</strong> — gravity at 95.9% of its standard value — rising back to full strength in clusters and in the Solar System, where precision tests already constrain any deviation.</p>
+      <p class="abstract" style="margin-bottom:0">The parameter set was locked and published on Zenodo on <strong>11 October 2026</strong>, one month before the Euclid DR1 Foundation release (12 November 2026), so the predictions cannot be adjusted after seeing the data. This page is the public index to that record: the model, the three frozen predictions, and the permanent DOI links.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="model-h">
+    <h2 id="model-h">The model — η(ρ)</h2>
+    <div class="formula">
+      <div class="f-main">η(ρ) = 1 − A ⁄ [ 1 + (ρ ⁄ ρ<sub>0</sub>)<sup>α</sup> ]</div>
+      <div class="f-note">Effective gravity G<sub>eff</sub> ⁄ G = η(ρ). Thin matter → weaker gravity. Dense matter → standard gravity.</div>
+    </div>
+    <div class="params" role="list" aria-label="Locked parameters">
+      <div class="param" role="listitem"><b>0.041</b><span>A — amplitude</span></div>
+      <div class="param" role="listitem"><b>1</b><span>α — power</span></div>
+      <div class="param" role="listitem"><b>10 ρ<sub>m,0</sub></b><span>ρ₀ — scale</span></div>
+      <div class="param" role="listitem"><b>0.959</b><span>η in voids</span></div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <p style="margin:0;font-size:14.5px;color:var(--muted)">Background value today η ≈ 0.963, rising to ≈ 0.977 at z = 1 and ≈ 0.989 at z = 2 as the universe was denser in the past. The companion background construction (RT + Λ mixture) is ghost-free, has c<sub>T</sub> = 1, and gives gravitational slip Φ ⁄ Ψ = 1 — so the model differs from ΛCDM mainly where matter is thinnest.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="pred-h">
+    <h2 id="pred-h">Three frozen predictions for Euclid DR1</h2>
+    <div class="preds">
+      <article class="pred">
+        <div class="pred-num">+4.28%</div>
+        <h3>Void size excess</h3>
+        <p>Cosmic voids should be larger than in ΛCDM, because weaker gravity in underdense regions lets them expand more. Testable with Euclid void catalogues.</p>
+        <span class="tag">Derived in v5.0</span>
+      </article>
+      <article class="pred">
+        <div class="pred-num">+2%</div>
+        <h3>Dwarf galaxy excess</h3>
+        <p>More dwarf galaxies than ΛCDM expects, in the low-density environments where the weakening is strongest.</p>
+        <span class="tag">Pre-registered target</span>
+      </article>
+      <article class="pred">
+        <div class="pred-num">−1.05</div>
+        <h3>w<sub>eff</sub> at z = 0</h3>
+        <p>Effective dark-energy equation of state w<sub>eff</sub> = −1.05 ± 0.02 today, with no phantom crossing at any redshift. Defined explicitly in the companion note below.</p>
+        <span class="tag">Pre-registered target</span>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="records-h">
+    <h2 id="records-h">Records &amp; permanent links</h2>
+
+    <div class="card">
+      <div class="record">
+        <div class="record-main">
+          <h3>1 &middot; Theory of Equilibrium v5.0 — Consolidated Pre-Registration Record</h3>
+          <p>The frozen record: locked parameter set, two-tier predictions, and full supersession log (v3.1b → v4.0 → v3.1c → v5.0). Signed Timothy M. Zimmer, 11 October 2026.</p>
+          <span class="doi">DOI: 10.5281/zenodo.23305333</span><br>
+          <a href="https://zenodo.org/records/23305333" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:14px;font-weight:600">zenodo.org/records/23305333 ↗</a>
+          &nbsp;·&nbsp;
+          <a href="https://doi.org/10.5281/zenodo.23305333" target="_blank" rel="noopener" style="font-size:14px;font-weight:600">doi.org/10.5281/zenodo.23305333 ↗</a>
+        </div>
+        <button class="copy-btn" data-copy="https://doi.org/10.5281/zenodo.23305333" type="button">Copy DOI link</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="record">
+        <div class="record-main">
+          <h3>2 &middot; Explicit definition of the w<sub>eff</sub> comparison for v5.0</h3>
+          <p>Companion note (2 November 2026, v5.0 untouched): pins −1.05 as w<sub>eff</sub> at z = 0, with H(z) from the RT + Λ model itself and the Euclid + DESI comparison method stated in advance.</p>
+          <span class="doi">DOI: 10.5281/zenodo.23891826</span><br>
+          <a href="https://zenodo.org/records/23891826" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:14px;font-weight:600">zenodo.org/records/23891826 ↗</a>
+          &nbsp;·&nbsp;
+          <a href="https://doi.org/10.5281/zenodo.23891826" target="_blank" rel="noopener" style="font-size:14px;font-weight:600">doi.org/10.5281/zenodo.23891826 ↗</a>
+        </div>
+        <button class="copy-btn" data-copy="https://doi.org/10.5281/zenodo.23891826" type="button">Copy DOI link</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="record">
+        <div class="record-main">
+          <h3>3 &middot; Theory paper (supplement)</h3>
+          <p>The accompanying theory paper, reporting the derivations behind the record — including the corrected void calculation, the growth suppression, and the RT + Λ background.</p>
+          <span class="doi">DOI: 10.5281/zenodo.23305968</span><br>
+          <a href="https://doi.org/10.5281/zenodo.23305968" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-size:14px;font-weight:600">doi.org/10.5281/zenodo.23305968 ↗</a>
+        </div>
+        <button class="copy-btn" data-copy="https://doi.org/10.5281/zenodo.23305968" type="button">Copy DOI link</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="honest-h">
+    <h2 id="honest-h">Read this straight</h2>
+    <div class="note">
+      <p style="margin:0"><strong>What the theory paper reports vs. what v5.0 froze:</strong> the v5.0 record above froze +4.28% for voids. The theory paper's more careful spherical calculation gives ≈ <strong>+0.5%</strong> for voids and <strong>−2.5% for fσ<sub>8</sub></strong> growth — both figures are on the record, unedited. The dwarf +2% is a pre-registered target, not a derivation. The bet that remains fully standing is <strong>w<sub>0</sub> = −1.05, no crossing</strong>. Nothing on this page changes v5.0; it only points to it.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="timeline-h">
+    <h2 id="timeline-h">Timeline</h2>
+    <div class="card" style="padding-top:6px;padding-bottom:6px">
+      <ul class="timeline">
+        <li><div class="t-date">11 Oct 2026</div><div class="t-body"><strong>v5.0 frozen &amp; published</strong> <span>— Zenodo timestamp secured, one month before DR1.</span></div></li>
+        <li><div class="t-date">2 Nov 2026</div><div class="t-body"><strong>w<sub>eff</sub> definition note published</strong> <span>— separate record; v5.0 untouched.</span></div></li>
+        <li><div class="t-date">12 Nov 2026</div><div class="t-body"><strong>Euclid DR1 Foundation released</strong> <span>— ~1,900 deg², images, spectra &amp; catalogues. Clustering / lensing cosmology products follow with complete DR1.</span></div></li>
+        <li><div class="t-date">Mid-2027</div><div class="t-body"><strong>Complete DR1</strong> <span>— first slice that can directly test w<sub>0</sub> and void cosmology at full strength.</span></div></li>
+        <li><div class="t-date">Mar 2029 · Oct 2031</div><div class="t-body"><strong>DR2 · DR3</strong> <span>— deeper tests of the same frozen numbers.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="find-h">
+    <h2 id="find-h">How to cite &amp; find this work</h2>
+    <div class="card">
+      <p class="find" style="margin:0">
+        <strong style="color:var(--ink)">Cite as:</strong> Zimmer, T. M. (2026). <em>Theory of Equilibrium v5.0 — Consolidated Pre-Registration Record.</em> Zenodo. https://doi.org/10.5281/zenodo.23305333<br><br>
+        <strong style="color:var(--ink)">Search terms this page answers:</strong> Theory of Equilibrium · Euclid DR1 predictions · density-dependent gravity · cosmic void size excess · dwarf galaxy excess · w<sub>0</sub> = −1.05 · w<sub>eff</sub> −1.05 · η(ρ) modified gravity · η<sub>void</sub> = 0.959 · pre-registered cosmology predictions.<br><br>
+        If you arrived here from a search for <em>“Euclid DR1 predictions”</em> or <em>“density-dependent gravity voids”</em> — this is Timothy M. Zimmer's pre-registered record. Use the DOI links above for the authoritative, timestamped versions.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Timothy M. Zimmer — Theory of Equilibrium v5.0</span>
+    <span>Pointer page · Records live on Zenodo under the DOIs above</span>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Link copied</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'); var t;
+  function show(msg){ toast.textContent=msg; toast.classList.add('show'); clearTimeout(t); t=setTimeout(function(){toast.classList.remove('show')},1800); }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var v=btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(v).then(function(){show('DOI link copied')},function(){show(v)});
+      } else {
+        var ta=document.createElement('textarea'); ta.value=v; document.body.appendChild(ta); ta.select();
+        try{document.execCommand('copy'); show('DOI link copied');}catch(e){show(v);}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
